@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asiel Asher Meza Rodríguez - 5F</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✅</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header_main">
+    <h1>App de Tareas</h1>
+  </header>
+
+  <main class="main_main">
+    <div class="container">
+      <form id="form">
+        <input type="text" placeholder="Input task..." id="input" class="form_input">
+        <button type="submit" class="form_button"><span>Agregar tarea</span></button>
+      </form>
+      <div class="tasks-list" id="tasks-list"></div>
+    </div>
+
+    <template id="template">
+      <div class="task_main yellow">
+        <p>Tarea #1</p>
+        <div class="task_icons-group">
+          <svg class="task_check-icon d-block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+
+          <svg class="task_undo-icon d-none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"/>
+          </svg>
+
+          <svg class="task_trash-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M135.2 17.7L128 32H32C14.3 32 0 46.3 0 64S14.3 96 32 96H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320l-7.2-14.3C307.4 6.8 296.3 0 284.2 0H163.8c-12.1 0-23.2 6.8-28.6 17.7zM416 128H32L53.2 467c1.6 25.3 22.6 45 47.9 45H346.9c25.3 0 46.3-19.7 47.9-45L416 128z"/>
+          </svg>
+        </div>
+      </div>
+    </template>
+  </main>
+
+  <footer class="footer_main">
+    <p>Programador: Asiel Asher Meza Rodríguez</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
